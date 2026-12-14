@@ -1,0 +1,4 @@
+[project]
+name = "tukih"
+version = "0.1.0"
+description = "Rel escape checks for file paths (python, single file, no dependencies)"
